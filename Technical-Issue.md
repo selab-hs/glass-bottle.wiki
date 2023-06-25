@@ -6,7 +6,7 @@
 
 #### ✔ [Git Action, ](https://github.com/InJun2/TIL/blob/main/Stack/Git/Git-Action.md) [S3, ](https://github.com/InJun2/TIL/blob/main/Stack/AWS/S3.md) [CodeDeploy](https://github.com/InJun2/TIL/blob/main/Stack/AWS/CodeDeploy.md)를 통한 CI/CD 자동화 진행
 
-#### ✔ [서브 모듈, repository secret을 이용한 민감한 데이터 관리]()
+#### ✔ [서브 모듈, repository secret을 이용한 민감한 데이터 관리](https://github.com/InJun2/TIL/blob/main/Stack/Git/SubModule-RepositorySecrets.md)
 
 ---
 ### *** Error ***
