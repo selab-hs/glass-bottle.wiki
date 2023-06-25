@@ -1,7 +1,7 @@
 ## Technical Issue
 
 ### *** Issue ***
-
+#### ✔[애플리케이션의 상태를 모니터링하는 Spring Actuator](https://github.com/InJun2/TIL/blob/main/Stack/Spring/Actuator.md)
 
 ---
 ### *** Error ***
