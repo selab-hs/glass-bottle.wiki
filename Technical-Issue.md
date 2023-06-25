@@ -4,6 +4,9 @@
 
 #### ✔ [애플리케이션의 상태를 모니터링하는 Spring Actuator](https://github.com/InJun2/TIL/blob/main/Stack/Spring/Actuator.md)
 
+#### ✔ [Git Action, S3, CodeDeploy를 통한 CI/CD 자동화 진행](https://github.com/InJun2/TIL/blob/main/Stack/Git/Git-Action.md)
+
+#### ✔ [서브 모듈, repository secret을 이용한 민감한 데이터 관리]()
 
 ---
 ### *** Error ***
