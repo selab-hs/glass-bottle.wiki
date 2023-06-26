@@ -29,4 +29,5 @@ DB에 직접 접근하여 데이터를 가져온다. 480ms로 시간이 오래 �
 
 <img width="568" alt="redis test 3" src="https://github.com/selab-hs/glass-bottle/assets/71416769/606db557-7663-4222-b127-73050f68fcbf">
 
-레디스에서 key를 조회해 보면 **targetUsers::2**가 존재하는 것을 확인할 수 있다.
+레디스에서 key를 조회해 보면 **targetUsers::2**가 존재하는 것을 확인할 수 있다.  
+(targetUsers는 위에서 설정한 value, 2는 key = "#mbtiId"를 뜻한다.)
