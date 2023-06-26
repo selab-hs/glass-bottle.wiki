@@ -6,7 +6,10 @@
 
 #### ✔ [서브 모듈, repository secret을 이용한 민감한 데이터 관리](https://github.com/InJun2/TIL/blob/main/Stack/Git/SubModule-RepositorySecrets.md)
 
+#### ✔ [yml 데이터를 사용 방법](https://github.com/InJun2/TIL/blob/main/Stack/Spring/Value-ConfigurationProperties.md)
+
 #### ✔ [Swagger를 이용한 문서화](https://github.com/InJun2/TIL/blob/main/Stack/Spring/Swagger.md)
+
 
 <br> 
 
