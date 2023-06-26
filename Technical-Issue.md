@@ -10,6 +10,8 @@
 
 #### ✔ [Swagger를 이용한 문서화](https://github.com/InJun2/TIL/blob/main/Stack/Spring/Swagger.md)
 
+#### ✔ [Slack Appender를 이용한 에러 발생시 모니터링](https://github.com/InJun2/TIL/blob/main/Stack/Spring/SlackAppender.md)
+
 
 <br> 
 
