@@ -11,7 +11,7 @@ Redis Cache에 정보가 있을 경우 해당 데이터를 조회해서 가져�
 
 #
 
-### 💁‍♀️ 처음 데이터를 조회했을 경우
+### 👉 처음 데이터를 조회했을 경우
 
 <img width="488" alt="redis test 1" src="https://github.com/selab-hs/glass-bottle/assets/71416769/1e0f07f0-a99b-4078-ac9d-829a05e2f5df">
 
@@ -20,7 +20,7 @@ DB에 직접 접근하여 데이터를 가져온다. 480ms로 시간이 오래 �
 
 #
 
-### 💁‍♀️ 두 번째로 데이터를 조회했을 경우
+### 👉 두 번째로 데이터를 조회했을 경우
 
 <img width="489" alt="redis test 2" src="https://github.com/selab-hs/glass-bottle/assets/71416769/03bf3dc6-d8ed-4f42-997f-e06fa6f0d7e2">
 
