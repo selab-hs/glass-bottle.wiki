@@ -1,6 +1,4 @@
-## Technical Issue
-
-### *** Issue ***
+## 🪡 Issue
 
 #### ✔ [애플리케이션의 상태를 모니터링하는 Spring Actuator](https://github.com/InJun2/TIL/blob/main/Stack/Spring/Actuator.md)
 
@@ -8,8 +6,11 @@
 
 #### ✔ [서브 모듈, repository secret을 이용한 민감한 데이터 관리](https://github.com/InJun2/TIL/blob/main/Stack/Git/SubModule-RepositorySecrets.md)
 
----
-### *** Error ***
+
+<br> 
+
+
+## 👿 Error
 
 #### ✔ [M1 사용시 Netty Error 발생](https://github.com/InJun2/TIL/blob/main/Stack/Error/M1-Netty-Error.md)
 
