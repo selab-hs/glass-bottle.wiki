@@ -12,6 +12,8 @@
 
 #### ✔ [Slack Appender를 이용한 에러 발생시 모니터링](https://github.com/InJun2/TIL/blob/main/Stack/Spring/SlackAppender.md)
 
+#### ✔ [답변 작성 전 유효시간 연장](https://github.com/InJun2/TIL/blob/main/ETC/Glass-Bottle-Reply-Letter-Check.md)
+
 <br> 
 
 
