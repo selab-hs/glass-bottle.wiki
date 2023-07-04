@@ -12,6 +12,7 @@
 
 #### ✔ [Slack Appender를 이용한 에러 발생시 모니터링](https://github.com/InJun2/TIL/blob/main/Stack/Spring/SlackAppender.md)
 
+#### ✔ [애플리케이션 실행 이후 다음날 확인 시 종료되는 Thread Starvation Error](https://github.com/InJun2/TIL/blob/main/Stack/Error/HikariPool-ThreadStarvation.md)
 
 <br> 
 
